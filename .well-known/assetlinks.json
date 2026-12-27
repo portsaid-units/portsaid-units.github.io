@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.portsaid_units.portal",
+    "sha256_cert_fingerprints": ["68:E4:1C:9B:85:2D:92:2D:D0:E7:C3:45:30:3F:C1:7A:5D:14:9D:C2:2B:E2:F7:45:AD:D9:8A:81:B0:FC:89:05"]
+  }
+}]
